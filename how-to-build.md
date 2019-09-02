@@ -1,13 +1,13 @@
-* [Build for Linux x86](build#build-for-linux-x86)
-* [Build for Windows x64 using VS2017](#build-for-windows-x64-using-visual-studio-community-2017)
-* [Build for MacOSX](build#build-for-macosx)
-* [Build for Raspberry Pi 3](build#build-for-raspberry-pi-3)
-* [Build for NVIDIA Jetson](build#build-for-nvidia-jetson)
-* [Build for ARM Cortex-A family with cross-compiling](build#build-for-arm-cortex-a-family-with-cross-compiling)
-* [Build for Android](build#build-for-android)
-* [Build for iOS on MacOSX with xcode](build#build-for-ios-on-macosx-with-xcode)
-* [Build for iOS on Linux with cctools-port](build#build-for-ios-on-linux-with-cctools-port)
-* [Build for Hisilicon platform with cross-compiling](build#build-for-hisilicon-platform-with-cross-compiling)
+* [Build for Linux x86](#build-for-linux-x86)
+* [Build for Windows x64 using VS2017](how-to-build#build-for-windows-x64-using-visual-studio-community-2017)
+* [Build for MacOSX](how-to-build#build-for-macosx)
+* [Build for Raspberry Pi 3](how-to-build#build-for-raspberry-pi-3)
+* [Build for NVIDIA Jetson](how-to-build#build-for-nvidia-jetson)
+* [Build for ARM Cortex-A family with cross-compiling](how-to-build#build-for-arm-cortex-a-family-with-cross-compiling)
+* [Build for Android](how-to-build#build-for-android)
+* [Build for iOS on MacOSX with xcode](how-to-build#build-for-ios-on-macosx-with-xcode)
+* [Build for iOS on Linux with cctools-port](how-to-build#build-for-ios-on-linux-with-cctools-port)
+* [Build for Hisilicon platform with cross-compiling](how-to-build#build-for-hisilicon-platform-with-cross-compiling)
 
 ***
 
